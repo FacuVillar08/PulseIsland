@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Isla para ChatGPT",
+  "version": "1.2.0",
+  "description": "Comparte localmente el estado de tus conversaciones de ChatGPT con Isla.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_title": "Configurar Isla",
+    "default_popup": "options.html"
+  }
+}

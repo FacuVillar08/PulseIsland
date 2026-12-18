@@ -1,0 +1,15 @@
+comtypes==1.5.0
+psutil==7.2.2
+pycaw==20260927
+PySide6_Essentials==6.12.1
+shiboken6==6.12.1
+typing_extensions==4.16.0
+winrt-runtime==4.2.1
+winrt-Windows.Foundation==4!10.0.28000.3231
+winrt-Windows.Foundation.Collections==4!10.0.28000.3231
+winrt-Windows.Media==4!10.0.28000.3231
+winrt-Windows.Media.Control==4!10.0.28000.3231
+winrt-Windows.Media.Playback==4!10.0.28000.3231
+winrt-Windows.Storage.Streams==4!10.0.28000.3231
+msal>=1.31,<2
+google-auth-oauthlib>=1.2,<2

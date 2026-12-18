@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.db*
+*.bak
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*credentials*.json
+*token*.json
+client_secret*.json
+*-pairing.txt
