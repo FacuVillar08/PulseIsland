@@ -57,21 +57,31 @@
 
 ### Windows
 
-1. Instalá [Python x64 3.11–3.14](https://www.python.org/downloads/windows/) y habilitá **Add Python to PATH**.
-2. Descargá o cloná este repositorio en una carpeta permanente.
-3. Ejecutá **install.cmd**. Crea el entorno virtual, instala las dependencias y abre Isla.
-4. Para volver a abrirla, ejecutá **Isla.cmd**. Para explorar estados simulados, cerrá Isla y ejecutá **Demo.cmd**.
-5. Abrí **Configuración** desde la isla o la bandeja y conectá las fuentes que quieras usar.
+Necesitás [Python x64 3.11–3.14](https://www.python.org/downloads/windows/) con **Add Python to PATH** y conexión a internet. Para usar los comandos siguientes, instalá también [Git](https://git-scm.com/download/win).
 
-La primera instalación necesita internet. Isla funciona sin permisos de administrador. Para conexiones de agentes también podés usar **Conectar.cmd** y revisar los hooks antes de confiar en ellos desde cada cliente.
+Abrí PowerShell en la carpeta donde quieras guardar PulseIsland y ejecutá
+
+```powershell
+git clone https://github.com/FacuVillar08/PulseIsland.git
+cd PulseIsland
+.\install.cmd
+```
+
+El instalador crea el entorno virtual, instala las dependencias y abre Isla. No requiere permisos de administrador.
+
+También podés descargar el proyecto desde [Descargar ZIP](https://github.com/FacuVillar08/PulseIsland/archive/refs/heads/main.zip). Extraé el ZIP en una carpeta permanente y ejecutá **install.cmd**.
+
+Para abrirlo después, ejecutá **Isla.cmd**. Para probar la interfaz con datos simulados, cerrá Isla y ejecutá **Demo.cmd**.
+
+Abrí **Configuración** desde la isla o la bandeja y conectá las fuentes que quieras usar. Para agentes también podés ejecutar **Conectar.cmd** y revisar los hooks y permisos de cada cliente.
 
 En **Configuración → Opciones → Pantalla de Isla** aparecen los monitores conectados. Elegí uno o **Todas las pantallas**. En ese modo, al acercar el puntero a una copia se activa la interacción en ese monitor.
 
 ### Instalación asistida con Claude o Codex
 
-Copiá este pedido en el cliente con el repositorio disponible:
+Compartí [PulseIsland](https://github.com/FacuVillar08/PulseIsland) con Claude o Codex y copiá este pedido
 
-> Instalá Isla en Windows siguiendo AGENTS.md. Ejecutá install.cmd --check y las pruebas. Mostrame los hooks que se agregarían y dejame elegir cuáles conectar. Abrí Isla.cmd y conservá mis permisos actuales.
+> Instalá PulseIsland desde https://github.com/FacuVillar08/PulseIsland en Windows siguiendo AGENTS.md. Ejecutá install.cmd --check y las pruebas. Mostrame los hooks que se agregarían y dejame elegir cuáles conectar. Abrí Isla.cmd y conservá mis permisos actuales.
 
 ## Cómo usarla
 
